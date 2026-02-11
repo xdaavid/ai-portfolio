@@ -1,0 +1,9 @@
+torch
+torchvision
+mlflow
+gradio
+pillow
+opencv-python
+numpy
+pycocotools
+tqdm

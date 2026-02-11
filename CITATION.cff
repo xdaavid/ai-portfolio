@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it."
+title: "AI Portfolio — Machine Learning, Deep Learning y MLOps"
+authors:
+  - family-names: "Salvatierra"
+    given-names: "David"
+date-released: 2026-02-11
+license: "MIT"

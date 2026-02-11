@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / experiments
+mlruns/
+*.log
+
+# Data & models (keep reproducible, avoid uploading large files)
+data/
+datasets/
+models/
+checkpoints/
+runs/
+outputs/
+
+# VS Code
+.vscode/

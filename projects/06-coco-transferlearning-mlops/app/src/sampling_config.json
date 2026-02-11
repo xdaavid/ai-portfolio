@@ -1,0 +1,7 @@
+{
+  "use_full_dataset": false,
+  "max_train_images": 1200,
+  "max_val_images": 250,
+  "sampling_strategy": "target-class-filter-then-cap",
+  "notes": "El subconjunto se construir\u00e1 filtrando por las 3 clases objetivo y luego aplicando un l\u00edmite m\u00e1ximo de im\u00e1genes."
+}
